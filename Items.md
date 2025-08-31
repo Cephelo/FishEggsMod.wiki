@@ -38,6 +38,10 @@ Squids and Glow Squids drop 0-2 tentacles when killed, both of which can be cook
 
 Crafted with 3 Cooked Squid Tentacles, 2 wheat/pasta, 2 Cooked Squid Eggs, an egg, and a bowl.  Returns a bowl when eaten, and is very sating.  Grants Luck III for 4 minutes, increasing the chance players fish up treasure while fishing.  Can still be eaten if the hunger bar is full.
 
+
+### Potions
+As mentioned, Squid Eggs can be used to brew Potions of Water Breathing in place of Pufferfish.  Glow Ink Sacs can brew Potions of Glowing (the same effect Spectral Arrows inflict) from Potions of Night Vision.  Ink Sacs can brew Potions of Blindness from Potions of Night Vision.
+
 ### Dev Wand
 <img width="160" height="160" alt="wand_160" src="https://github.com/user-attachments/assets/d9d4e486-12e9-4e83-8f72-992872c03fa1" />
 
