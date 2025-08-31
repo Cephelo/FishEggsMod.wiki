@@ -34,5 +34,7 @@ Squid in love mode will swim towards any other squid of their type in love mode,
 
 # Axolotls
 ## __Axolotl's Automatic Breeding__
+<img width="605" height="378" alt="2025-08-31_14 44 44" src="https://github.com/user-attachments/assets/707d5a12-d086-4cf0-b3b4-869b5ab04d6b" />
 
+When axolotls successfully hunt and kill any Tropical Fish, they have a __40% chance__ to enter love mode.  Everything else is vanilla.
 
