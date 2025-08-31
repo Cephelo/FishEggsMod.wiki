@@ -14,7 +14,7 @@ Fish __can be fed a matching food item by hand__ to manually put them into love 
 ## __Fish Breeding__
 <img width="605" height="378" alt="2025-08-31_11 32 13" src="https://github.com/user-attachments/assets/31c1a8c1-071a-4b4f-bd40-3199a762560f" />
 
-Fish in love mode will swim towards any other fish of their type in love mode __faster than usual__, as long as they detect a possible partner within __8 blocks__.  They will breed once within __1.1 blocks__ of each other, producing a Fish Eggs item and an XP orb with a value of __1-4 experience__.  Fish that breed will be given Regeneration for __3 seconds__, and will not be able to breed or chase food for __5 minutes__.  Fish that breed __will no longer despawn__ by default.  Fish that hatch from Fish Eggs __will not despawn__ by default.
+Fish in love mode will swim towards any other fish of their type in love mode __faster than usual__, as long as they detect a possible partner within __8 blocks__.  They will breed once within __1 block__ of each other, producing a Fish Eggs item and an XP orb with a value of __1-4 experience__.  Fish that breed will be given Regeneration for __3 seconds__, and will not be able to breed or chase food for __5 minutes__.  Fish that breed __will no longer despawn__ by default.  Fish that hatch from Fish Eggs __will not despawn__ by default.
 
 # Squid Behaviors
 ## __Squid Hunting Fish__
