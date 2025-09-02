@@ -29,7 +29,7 @@ Cooked Squid Eggs are produced when Squid Eggs are cooked in a Furnace, Smoker, 
 
 ### Squid Tentacles
 <img width="160" height="160" alt="sq_160" src="https://github.com/user-attachments/assets/ca7433d5-773c-4fa2-89c3-5557e2073953" />
-<img width="160" height="160" alt="gsq_160" src="https://github.com/user-attachments/assets/be3272eb-3a1b-492e-a413-244bb60acd2b" />
+<img width="160" height="160" alt="glowt-160" src="https://github.com/user-attachments/assets/52a4c179-210b-4809-9d5f-f3066ce07f35" />
 <img width="160" height="160" alt="csq_160" src="https://github.com/user-attachments/assets/307f725d-9340-4f1b-8b39-1ce5a51fc29e" />
 
 Squids and Glow Squids drop 0-2 tentacles when killed, both of which can be cooked into a Cooked Squid Tentacle.  All 3 are edible, but Cooked Squid Tentacles are the most sating.  Glow Squid Tentacles give 15 seconds of Glowing when eaten.  Raw Squid Tentacles can replace the slimeball in the Lead and Sticky Piston recipes.  All squid tentacles can act as replacements for raw or cooked fish in any applicable recipes.
